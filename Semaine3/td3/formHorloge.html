@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+    <head>
+        <title>Horloge</title>
+        <meta charset="UTF-8" />
+        <link rel="stylesheet" href="" />
+        <script src="checkbox.js"></script>
+        <style>
+            form input[name='bg']:disabled{
+                color : lightgrey;
+                opacity : 0.2;
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+            <h1>Formulaire Horloge</h1>
+        </header>
+        
+        <form action="horloge.php" method="GET">
+        <fieldset>
+            <legend>Réglage de l'horloge</legend>
+
+            <label for="hours">Heures :</label>
+            <input type="number" id="hours" name="hours"
+                   min="0" max="23" step="1" required>
+
+            <br><br>
+
+            <label for="minutes">Minutes :</label>
+            <input type="number" id="minutes" name="minutes"
+                   min="0" max="59" step="1" required>
+
+            <br><br>
+
+            <label for="seconds">Secondes :</label>
+            <input type="number" id="seconds" name="seconds"
+                   min="0" max="59" step="1" required>
+
+            <br><br>
+
+            <br><br>
+
+        <label for="hands">Couleur des aiguilles :</label>
+        <input type="color" id="hands" name="hands" value="#663399">
+
+        <label for="markers">Couleur des marqueurs :</label>
+<input type="color" id="markers" name="markers" value="#808080">
+
+<br><br>
+
+<label for="bg">Couleur du fond :</label>
+<input type="color" id="bg" name="bg" disabled="">
+
+<label for="transparent">Transparent :</label>
+<input type="checkbox" id="transparent" name="transparent" checked="">
+
+            <input type="submit" value="Afficher l'horloge">
+        </fieldset>
+        </form>     
+    </body>
+    
+</html>
